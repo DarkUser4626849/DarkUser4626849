@@ -1,135 +1,146 @@
 <!--
-  DARKUSER4626849 | GAMING & PROGRAMMING PROFILE
-  Copy everything into your GitHub profile README.md
+    DARKUSER4626849
+    DARK DEVELOPER PROFILE
 -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:191970,100:6A0DAD&height=200&section=header&text=DARKUSER4626849&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=PROGRAMMER%20%7C%20GAME%20DEVELOPER&descAlignY=60&descSize=17" width="100%"/>
+# 🌑 DARKUSER4626849
 
-<img src="https://readme-typing-svg.demolab.com?font=Courier+New&weight=700&size=20&duration=3000&pause=1000&color=9D4EDD&center=true&vCenter=true&width=600&lines=Hello%2C+World!;Welcome+to+my+digital+world.;Building+ideas+through+code.;Learning.+Creating.+Improving." alt="Typing SVG"/>
+### `> Aspiring Programmer_` | `> Game Developer_` | `> Digital Creator_`
 
-<br/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=00FF99&center=true&vCenter=true&width=600&lines=Initializing+developer+profile...;Learning+%3A%3A+C%2B%2B+%7C+C%23+%7C+Python;Building+virtual+worlds...;Turning+ideas+into+code." alt="Typing SVG" />
 
-[![GitHub](https://img.shields.io/badge/GitHub-DarkUser4626849-181717?style=for-the-badge&logo=github)](https://github.com/DarkUser4626849)
-![Profile Views](https://komarev.com/ghpvc/?username=DarkUser4626849&style=for-the-badge&color=6A0DAD&label=PROFILE+VIEWS)
+![Profile Views](https://komarev.com/ghpvc/?username=DarkUser4626849&color=0e0e0e&style=flat-square&label=PROFILE+VIEWS)
 
 </div>
 
 ---
 
-## 🌑 WHO AM I?
+## 🖥️ `01 // SYSTEM INFORMATION`
 
-**Hello there! I'm DarkUser4626849.**
+```yaml
+Username: DarkUser4626849
+Role: Aspiring Programmer / Game Developer
+Main_Language: C++
+Other_Languages: C#, Python
+Interests:
+  - Game Development
+  - Software Engineering
+  - Open-World Games
+  - Computer Science
+Environment: VS Code / GitHub
+Status: Learning, Building & Improving
+```
 
-I'm an aspiring programmer and game developer passionate about technology, software development and creating virtual worlds.
+Welcome to my GitHub profile.
 
-I enjoy exploring how things work, solving problems, experimenting with code and continuously improving my skills.
+I'm passionate about programming, game development and technology. I enjoy understanding how things work, solving problems and transforming ideas into interactive experiences through code.
+
+- 🔭 **Currently working on:** Programming projects and exploring game development.
+- 🌱 **Currently learning:** C++, Python, C# and software development.
+- 👯 **Looking to collaborate on:** Interesting programming and game development projects.
+- 🤔 **Looking for help with:** Advanced C++, game programming and software engineering.
+- 💬 **Ask me about:** Programming, C++, Python and game development.
+- 📫 **Reach me:** Through GitHub.
+- 😄 **Pronouns:** He/Him
+- ⚡ **Fun fact:** Night owl, detective-story enthusiast and lover of dark aesthetics and virtual worlds.
+
+---
+
+## ⚙️ `02 // TECH STACK`
+
+### Programming Languages
+
+<p>
+<img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
+<img src="https://img.shields.io/badge/C%23-68217A?style=for-the-badge&logo=csharp&logoColor=white" />
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+</p>
+
+### Development Tools
+
+<p>
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
+</p>
+
+### Game Development
+
+<p>
+<img src="https://img.shields.io/badge/Unity-FFFFFF?style=for-the-badge&logo=unity&logoColor=black" />
+</p>
+
+---
+
+## 🎮 `03 // GAME DEVELOPMENT`
+
+My biggest ambition is to become a skilled game developer and create original gaming experiences.
+
+**Areas that interest me:**
+
+- 🌌 2D & 3D Game Development
+- 🏙️ Open-World Game Design
+- ⚔️ Gameplay Programming
+- 🎯 Game Mechanics
+- 🧩 Problem Solving
+- 🖥️ Software Engineering
+
+**Long-term objective:** Develop ambitious 3D open-world games with immersive environments, interesting gameplay and freedom of exploration.
+
+---
+
+## 🚀 `04 // MISSION OBJECTIVES`
+
+- [ ] Master C++ programming.
+- [ ] Improve my C# and Python skills.
+- [ ] Build original programming projects.
+- [ ] Develop my own 2D game.
+- [ ] Develop my own 3D game.
+- [ ] Improve my software engineering knowledge.
+- [ ] Create an ambitious open-world game.
+
+---
+
+## 💻 `05 // DEVELOPER TERMINAL`
 
 ```cpp
 #include <iostream>
+#include <string>
 
 int main() {
-    std::cout << "Welcome to my world!" << std::endl;
-    std::cout << "Turning ideas into reality." << std::endl;
+
+    std::string developer = "DarkUser4626849";
+    std::string mission = "Create something extraordinary";
+
+    std::cout << "Developer: " << developer << '\n';
+    std::cout << "Mission: " << mission << '\n';
+
+    std::cout << "System status: Learning..." << '\n';
 
     return 0;
 }
 ```
 
-## 💻 DEVELOPER STATUS
-
-| Category | Current Status |
-|:---|:---|
-| 🎯 Main focus | Programming & Game Development |
-| 🌱 Learning | C++, C#, Python |
-| 🎮 Game Engine | Unity |
-| 🛠️ Tools | Git, GitHub, VS Code |
-| 🚀 Mission | Becoming a highly skilled programmer |
-
-## ⚡ TECH STACK
-
-### Programming Languages
-
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-68217A?style=for-the-badge&logo=csharp&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-
-### Tools & Technologies
-
-![Unity](https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-
 ---
 
-## 🎮 GAME DEVELOPMENT & INTERESTS
+## 🌑 `06 // DEVELOPER PHILOSOPHY`
 
-- 🎮 2D and 3D Game Development
-- 🌍 Open-World Game Design
-- ⚔️ Game Mechanics and Programming
-- 💻 Software Engineering
-- 🧠 Problem Solving and Logical Thinking
-- 🔬 Technology and Computer Science
-- 🌌 Creating Interactive Worlds
+> "Programming is not just about writing code.
+> It's about understanding problems, exploring possibilities
+> and creating something that didn't exist before."
 
-## 🚀 CURRENT MISSIONS
-
-- [ ] Master C++ programming.
-- [ ] Improve my C# and Python skills.
-- [ ] Develop original 2D and 3D games.
-- [ ] Learn advanced programming techniques.
-- [ ] Build a collection of personal projects.
-- [ ] Eventually create ambitious open-world games.
-
----
-
-## 📊 GITHUB STATISTICS
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=DarkUser4626849&show_icons=true&theme=midnight-purple&hide_border=true&count_private=true" width="49%"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=DarkUser4626849&layout=compact&theme=midnight-purple&hide_border=true" width="49%"/>
-
-<img src="https://streak-stats.demolab.com?user=DarkUser4626849&theme=midnight-purple&hide_border=true" width="70%"/>
-
-</div>
-
----
-
-## 🦇 BEYOND THE CODE
-
-A few things about me:
-
-- 🌑 Dark aesthetics and minimalist design.
-- 🌃 Nighttime atmosphere and city lights.
-- 🔍 Detective stories, mysteries and investigations.
-- 🎮 Gaming and virtual worlds.
-- 🧠 Analytical thinking and curiosity.
-- 🎧 Music and quiet moments.
-
----
-
-## 🌌 MY PHILOSOPHY
-
-> "The best way to predict the future is to create it."
-
-I believe programming is more than writing lines of code.
-
-It's creativity, independence, curiosity, problem-solving and the ability to turn imagination into something real.
-
-### LEARN. EXPERIMENT. BUILD. IMPROVE. REPEAT.
+### `LEARN // EXPERIMENT // BUILD // IMPROVE`
 
 ---
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6A0DAD,50:191970,100:000000&height=120&section=footer" width="100%"/>
+### ⚡ END OF TRANSMISSION ⚡
 
-**Thanks for visiting my profile!**
+**Thanks for visiting my profile.**
 
-🌑 *DarkUser4626849 — End of transmission.*
+`DarkUser4626849 | 2026`
 
 </div>
