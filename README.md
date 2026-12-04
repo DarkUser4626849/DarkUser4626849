@@ -1,16 +1,23 @@
-## Hi there 👋
+## Hi there 👋 I'm DarkUser4626849
 
-<!--
-**DarkUser4626849/DarkUser4626849** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Aspiring Programmer & Game Developer
 
-Here are some ideas to get you started:
+- 🔭 I'm currently working on programming projects and exploring game development.
+- 🌱 I'm currently learning C++, Python, C# and improving my software development skills.
+- 👯 I'm interested in collaborating on programming and game development projects.
+- 🤔 I'm looking for help with advanced C++, game programming and software development.
+- 💬 Ask me about programming, game development, C++, Python and game design.
+- 📫 How to reach me: Through GitHub.
+- 😄 Pronouns: He/Him
+- ⚡ Fun fact: I love dark themes, detective stories, technology and creating virtual worlds.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Languages & Tools
+C++ | C# | Python | GitHub
+
+### 🎯 Goals
+- Become an excellent programmer.
+- Master C++.
+- Develop my own 2D and 3D games.
+- Build ambitious game development projects.
+
+🌑 *"Learn. Code. Create. Repeat."
