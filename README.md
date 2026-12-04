@@ -17,10 +17,9 @@ Welcome to my GitHub profile! I'm passionate about programming, game development
 
 ### 🛠️ Languages & Technologies
 
-- **Programming:** C++, Python, C#, GDScript
-- **Web Development:** HTML, CSS, JavaScript
+- **Programming:** C++, C#, Python
 - **Tools:** Git, GitHub, VS Code
-- **Game Development:** Godot, Unity
+- **Game Development:** Unity
 
 ### 🎮 My Interests
 
