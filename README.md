@@ -1,166 +1,143 @@
-\<!-- ====================================================  DARKUSER4626849 | GITHUB PROFILE README  Dark Developer / Gaming / Programming Edition ==================================================== -->
+<!-- ===================================== -->
+<!--       DARKUSER4626849 PROFILE         -->
+<!-- ===================================== -->
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://user-images.githubusercontent.com/74038190/213866269-5d00981c-7c98-46d7-8a8e-16f462f15227.gif](https://user-images.githubusercontent.com/74038190/213866269-5d00981c-7c98-46d7-8a8e-16f462f15227.gif)" width="120">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&duration=3000&pause=1000&color=8B5CF6&center=true&vCenter=true&width=650&lines=Hello%2C+World!+I'm+DarkUser4626849;Aspiring+Game+Developer;Programmer+%7C+Technology+Enthusiast;Turning+Ideas+Into+Code." alt="Typing SVG" />
 
-# 🌑 DARKUSER4626849
+<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="420" alt="Coding animation"/>
 
-### `Aspiring Programmer // Game Developer // Technology Enthusiast`
+### 💻 PROGRAMMER | 🎮 GAME DEVELOPER | 🌑 NIGHT OWL
 
-\<img src="[https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=8B949E&center=true&vCenter=true&width=600&lines=Hello%2C+World!;Learning+C%2B%2B+and+Python...;Building+games+and+exploring+code...;Turning+ideas+into+reality](https://readme-typing-svg.herokuapp.com?font=Fira+Code\&size=18\&duration=3000\&pause=1000\&color=8B949E\&center=true\&vCenter=true\&width=600\&lines=Hello%2C+World!;Learning+C%2B%2B+and+Python...;Building+games+and+exploring+code...;Turning+ideas+into+reality)." alt="Typing SVG" />
+[![GitHub](https://img.shields.io/badge/GitHub-DarkUser4626849-181717?style=for-the-badge&logo=github)](https://github.com/DarkUser4626849)
+[![Profile Views](https://komarev.com/ghpvc/?username=DarkUser4626849&color=8b5cf6&style=for-the-badge&label=PROFILE+VIEWS)](https://github.com/DarkUser4626849)
 
-\<img src="[https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:161B22,100:30363D&height=3&section=header](https://capsule-render.vercel.app/api?type=rect\&color=0:000000,50:161B22,100:30363D\&height=3\&section=header)" width="100%">
-
-\
-
-
-\</div>
+</div>
 
 ---
 
-## 👨‍💻 ABOUT ME
+## 👨‍💻 About Me
 
-\<img align="right" width="180" src="[https://user-images.githubusercontent.com/74038190/213910842-5a320d6b-e48f-4d41-a901-0e6a357e8dae.gif](https://user-images.githubusercontent.com/74038190/213910842-5a320d6b-e48f-4d41-a901-0e6a357e8dae.gif)" />
-
-Welcome to my corner of GitHub!
+Hello! Welcome to my corner of GitHub.
 
 I'm an aspiring programmer and game developer passionate about technology, software development and creating interactive worlds.
 
-I enjoy exploring how things work, solving programming problems and turning ideas into reality through code.
+I enjoy exploring how things work, solving programming challenges and transforming ideas into working projects.
 
 - 🔭 **Currently working on:** Programming projects and game development experiments.
-- 🌱 **Currently learning:** C++, Python, C# and software engineering.
-- 👯 **Looking to collaborate on:** Programming and game development projects.
-- 🤔 **Looking for help with:** Advanced C++, game programming and software architecture.
-- 💬 **Ask me about:** Programming, C++, Python, game development and game design.
+- 🌱 **Currently learning:** C++, C# and Python.
+- 👯 **Looking to collaborate on:** Interesting programming and game development projects.
+- 🤔 **Looking for help with:** Advanced programming, game mechanics and software engineering.
+- 💬 **Ask me about:** C++, Python, game development and programming.
 - 📫 **Reach me:** Through GitHub.
 - 😄 **Pronouns:** He/Him.
 - ⚡ **Fun fact:** Night owl, detective-story enthusiast, gamer and lover of dark aesthetics.
 
-\<br clear="right"/>
+---
+
+## 🛠️ Languages & Technologies
+
+<div align="center">
+
+### Programming Languages
+
+<img src="https://skillicons.dev/icons?i=cpp,cs,python" alt="Programming languages"/>
+
+### Tools & Development
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio" alt="Development tools"/>
+
+### Game Development
+
+<img src="https://skillicons.dev/icons?i=unity" alt="Game development"/>
+
+</div>
 
 ---
 
-## ⚙️ TECH STACK
+## 🎮 Gaming & Game Development
 
-### 💻 Programming Languages
+<div align="center">
 
-\<p align="left"> \<img src="[https://skillicons.dev/icons?i=cpp,cs,python,html,css,js&theme=dark](https://skillicons.dev/icons?i=cpp,cs,python,html,css,js\&theme=dark)" /> \</p>
+<img src="https://img.shields.io/badge/GAME%20DEVELOPMENT-8B5CF6?style=for-the-badge&logo=unity&logoColor=white"/>
+<img src="https://img.shields.io/badge/2D%20%26%203D%20GAMES-181717?style=for-the-badge&logo=unrealengine&logoColor=white"/>
+<img src="https://img.shields.io/badge/OPEN%20WORLD-333333?style=for-the-badge&logo=steam&logoColor=white"/>
 
-### 🛠️ Tools & Development Environments
+</div>
 
-\<p align="left"> \<img src="[https://skillicons.dev/icons?i=git,github,vscode,visualstudio,unity&theme=dark](https://skillicons.dev/icons?i=git,github,vscode,visualstudio,unity\&theme=dark)" /> \</p>
+**My interests:**
 
----
+- 🕹️ 2D and 3D game development.
+- 🌍 Open-world game design.
+- ⚔️ Game mechanics and interactive systems.
+- 🎮 Gaming technology and game engines.
+- 💻 Programming game systems from scratch.
 
-## 🎮 GAME DEVELOPMENT
-
-\<img align="right" width="190" src="[https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif](https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif)" />
-
-My long-term ambition is to become a skilled game developer capable of creating original and ambitious games.
-
-**Areas of interest:**
-
-- 🕹️ 2D & 3D Game Development
-- 🌍 Open-World Game Design
-- ⚔️ Gameplay Programming
-- 🎭 Game Mechanics & Systems
-- 🧠 Artificial Intelligence in Games
-- 🎮 Interactive Environments
-
-\<br clear="right"/>
-
-### 🕹️ Gaming Corner
-
-\<div align="center">
-
-\<img src="[https://commons.wikimedia.org/wiki/Special\:FilePath/N64-Console-Set.jpg](https://commons.wikimedia.org/wiki/Special\:FilePath/N64-Console-Set.jpg)" width="430" alt="Nintendo 64 console and controller"/>
-
-*Classic gaming inspiration.*
-
-\<img src="[https://user-images.githubusercontent.com/74038190/212284158-e840e285-664b-44d7-b79b-e264b5e54825.gif](https://user-images.githubusercontent.com/74038190/212284158-e840e285-664b-44d7-b79b-e264b5e54825.gif)" width="300" alt="Pac-Man animation"/>
-
-\</div>
-
----
-
-## 📊 GITHUB STATISTICS
-
-\<div align="center">
-
-### 📈 Overall Statistics
-
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=DarkUser4626849&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=DarkUser4626849\&show_icons=true\&theme=github_dark\&hide_border=true\&include_all_commits=true)" />
-
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=DarkUser4626849&layout=compact&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=DarkUser4626849\&layout=compact\&theme=github_dark\&hide_border=true)" />
-
-### 🔥 Contribution Streak
-
-\<img width="70%" src="[https://streak-stats.demolab.com?user=DarkUser4626849&theme=github-dark-blue&hide_border=true](https://streak-stats.demolab.com?user=DarkUser4626849\&theme=github-dark-blue\&hide_border=true)" />
-
-### 🏆 GitHub Trophies
-
-\<img width="95%" src="[https://github-profile-trophy.vercel.app/?username=DarkUser4626849&theme=darkhub&no-frame=true&no-bg=true&margin-w=8](https://github-profile-trophy.vercel.app/?username=DarkUser4626849\&theme=darkhub\&no-frame=true\&no-bg=true\&margin-w=8)" />
-
-### 📉 Contribution Activity
-
-\<img width="95%" src="[https://github-readme-activity-graph.vercel.app/graph?username=DarkUser4626849&bg_color=0d1117&color=8b949e&line=58a6ff&point=ffffff&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=DarkUser4626849\&bg_color=0d1117\&color=8b949e\&line=58a6ff\&point=ffffff\&area=true\&hide_border=true)" />
-
-\</div>
-
----
-
-## 🚀 MY GOALS
-
-- [ ] Master C++ programming.
-- [ ] Improve my C# and Python skills.
-- [ ] Become an excellent software developer.
-- [ ] Develop original 2D and 3D games.
-- [ ] Understand advanced gameplay programming.
-- [ ] Build ambitious open-world game projects.
-- [ ] Contribute to interesting programming projects.
-
----
-
-## 🧠 DEVELOPER MINDSET
-
-\<div align="center">
+### My Gaming Corner
 
 ```text
-  ┌─────────────────────────────────────┐
-  │                                     │
-  │       LEARN                         │
-  │         ↓                           │
-  │       EXPERIMENT                    │
-  │         ↓                           │
-  │       WRITE CODE                    │
-  │         ↓                           │
-  │       SOLVE PROBLEMS                │
-  │         ↓                           │
-  │       BUILD SOMETHING               │
-  │         ↓                           │
-  │       IMPROVE                       │
-  │                                     │
-  └─────────────────────────────────────┘
+       ___________________________
+      |                           |
+      |       DARKUSER4626849     |
+      |                           |
+      |       [ GAME MODE ]       |
+      |                           |
+      |   C++  |  GAME DEV  |  3D |
+      |___________________________|
+           O                 O
 ```
-
-### 🌑 "Learn. Experiment. Build. Improve. Repeat."
-
-\</div>
 
 ---
 
-\<div align="center">
+## 📊 GitHub Statistics
 
-\<img src="[https://user-images.githubusercontent.com/74038190/212748830-4c709398-a386-4761-84d7-9e10b98fbe6e.gif](https://user-images.githubusercontent.com/74038190/212748830-4c709398-a386-4761-84d7-9e10b98fbe6e.gif)" width="300" alt="Night-themed animation"/>
+<div align="center">
 
-### Thanks for visiting my profile!
+<img width="49%" src="https://github-stats-extended.vercel.app/api?username=DarkUser4626849&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics"/>
 
-**See you in the next commit.** 💻
+<img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=DarkUser4626849&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most used languages"/>
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:161B22,100:30363D&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:000000,50:161B22,100:30363D\&height=100\&section=footer)" width="100%"/>
+<br/>
 
-\</div>
+<img width="65%" src="https://streak-stats.demolab.com/?user=DarkUser4626849&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
 
-\<!-- END OF README -->&#x20;
+</div>
+
+---
+
+## 🏆 GitHub Achievements
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=DarkUser4626849&theme=discord&no-frame=true&no-bg=true&margin-w=8" alt="GitHub trophies"/>
+
+</div>
+
+---
+
+## 🎯 My Goals
+
+- Master C++ and C#.
+- Become a highly skilled programmer.
+- Improve my software engineering knowledge.
+- Develop original 2D and 3D games.
+- Explore advanced game programming.
+- Create ambitious open-world game projects.
+- Continuously improve through practical projects.
+
+---
+
+## 🌑 My Philosophy
+
+> "Programming is not just about writing code. It's about imagination, creativity, problem-solving and turning ideas into reality."
+
+<div align="center">
+
+### LEARN. EXPERIMENT. BUILD. IMPROVE. REPEAT.
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3500&pause=1200&color=8B5CF6&center=true&vCenter=true&width=500&lines=Think+like+a+programmer.;Create+like+a+game+developer.;Never+stop+learning." alt="Developer motto"/>
+
+**Thanks for visiting my profile!** 🌑
+
+</div>
